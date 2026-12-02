@@ -251,6 +251,9 @@ p { margin: 0 0 1.1em; }
 .pi { display: grid; grid-template-columns: 160px 1fr; gap: 32px; align-items: start; }
 .pi .avatar { width: 160px; height: 160px; flex-basis: 160px; font-size: 2.6rem; }
 
+.support { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: start; }
+.support .avatar { width: 120px; height: 120px; flex-basis: 120px; font-size: 2rem; }
+
 /* ---------- Publications ---------- */
 
 .pubs { list-style: none; padding: 0; margin: 0; }
@@ -300,6 +303,7 @@ p { margin: 0 0 1.1em; }
   .hero::after { background: linear-gradient(180deg, rgba(12, 17, 23, 0.55), var(--bg) 85%); }
   .principal { padding: 24px; }
   .pi { grid-template-columns: 1fr; }
+  .support { grid-template-columns: 1fr; }
   .triad { grid-template-columns: 1fr; gap: 28px; }
   main section { padding: 52px 0; }
 }
