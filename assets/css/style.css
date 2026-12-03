@@ -253,6 +253,8 @@ p { margin: 0 0 1.1em; }
 
 .support { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: start; }
 .support .avatar { width: 120px; height: 120px; flex-basis: 120px; font-size: 2rem; }
+.support h2 { font-size: calc(1.9rem - 1pt); }
+.support .prose p { font-size: calc(17px - 1pt); }
 
 /* ---------- Publications ---------- */
 
